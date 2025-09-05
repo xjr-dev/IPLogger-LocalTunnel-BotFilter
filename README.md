@@ -1,0 +1,1 @@
+15 20 dkda yaptığım bişey local tunnel üzerinden çalışıyo passwordu karşıya iletmeniz lazım. Sub domain, port ve yönlendirilecek siteyi girebiliyosunuz.
