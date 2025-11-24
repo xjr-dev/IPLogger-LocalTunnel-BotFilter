@@ -1,1 +1,1 @@
-15 20 dkda yaptığım bişey local tunnel üzerinden çalışıyo passwordu karşıya iletmeniz lazım. Sub domain, port ve yönlendirilecek siteyi girebiliyosunuz.
+I built something in about 15–20 minutes that works over a local tunnel. You need to send the password to the other side. You can enter the subdomain, port, and the site to be forwarded.
